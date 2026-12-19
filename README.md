@@ -49,7 +49,7 @@ telco-churn-monitoring/
 Requires Python 3.11 or newer.
 
 ```bash
-git clone https://github.com/tm-byte-volt/telco-churn-monitoring.git
+https://github.com/HRSZ615/telco-churn-monitoring.git
 cd telco-churn-monitoring
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
